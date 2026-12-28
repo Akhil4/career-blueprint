@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="'Archivo Variable', Archivo, Helvetica, Arial, sans-serif">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#fff" stroke-opacity=".1"/></pattern>
+    <pattern id="open" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V13" stroke="#fff" stroke-opacity=".35" stroke-width="7"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#1b3fae"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <text x="56" y="128" font-size="96" font-weight="800" letter-spacing="-3" fill="#fff">Akhil Kukreja</text>
+  <text x="58" y="182" font-size="35" font-weight="600" fill="#ffd23f">Quality Assurance Engineer</text>
+  <text x="58" y="226" font-size="25" fill="#d6e0ff">10 years in API testing, automation and financial messaging</text>
+  <rect x="40" y="262" width="1120" height="368" fill="#fff"/>
+  <path d="M400.0 286V568" stroke="#d6d6dc"/>
+  <text x="400.0" y="596" font-size="20" font-family="'IBM Plex Mono', Menlo, monospace" fill="#4e566c">2017</text>
+  <path d="M471.0 286V568" stroke="#d6d6dc"/>
+  <path d="M542.0 286V568" stroke="#d6d6dc"/>
+  <text x="542.0" y="596" font-size="20" font-family="'IBM Plex Mono', Menlo, monospace" fill="#4e566c">2019</text>
+  <path d="M613.0 286V568" stroke="#d6d6dc"/>
+  <path d="M684.0 286V568" stroke="#d6d6dc"/>
+  <text x="684.0" y="596" font-size="20" font-family="'IBM Plex Mono', Menlo, monospace" fill="#4e566c">2021</text>
+  <path d="M755.0 286V568" stroke="#d6d6dc"/>
+  <path d="M826.0 286V568" stroke="#d6d6dc"/>
+  <text x="826.0" y="596" font-size="20" font-family="'IBM Plex Mono', Menlo, monospace" fill="#4e566c">2023</text>
+  <path d="M897.0 286V568" stroke="#d6d6dc"/>
+  <path d="M968.0 286V568" stroke="#d6d6dc"/>
+  <text x="968.0" y="596" font-size="20" font-family="'IBM Plex Mono', Menlo, monospace" fill="#4e566c">2025</text>
+  <path d="M1039.0 286V568" stroke="#d6d6dc"/>
+  <text x="66" y="318" font-size="23" font-weight="700" fill="#1d4ec8">Confidential</text>
+  <rect x="991.7" y="291" width="118.3" height="37" fill="#1d4ec8"/>
+  <rect x="991.7" y="291" width="118.3" height="37" fill="url(#open)"/>
+  <text x="66" y="365" font-size="23" font-weight="700" fill="#b3400e">Nagarro</text>
+  <rect x="737.2" y="338" width="260.3" height="37" fill="#b3400e"/>
+  <text x="66" y="412" font-size="23" font-weight="700" fill="#0b725f">Axelerant</text>
+  <rect x="684.0" y="385" width="59.2" height="37" fill="#0b725f"/>
+  <text x="66" y="459" font-size="23" font-weight="700" fill="#46700e">Deloitte</text>
+  <rect x="613.0" y="432" width="76.9" height="37" fill="#46700e"/>
+  <text x="66" y="506" font-size="23" font-weight="700" fill="#b0256b">Srijan Technologies Pvt. Ltd.</text>
+  <rect x="577.5" y="479" width="35.5" height="37" fill="#b0256b"/>
+  <text x="66" y="553" font-size="23" font-weight="700" fill="#6d3bb5">Accenture</text>
+  <rect x="400.0" y="526" width="177.5" height="37" fill="#6d3bb5"/>
+  <path d="M400 568H1110" stroke="#7a8296"/>
+</svg>
